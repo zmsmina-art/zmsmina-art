@@ -1,6 +1,6 @@
 # Mina Mankarious
 
-**Founder of [Olunix](https://olunix.com) and creator of Vantage** -- building products and growth systems for founders, based in Toronto, Ontario, Canada.
+**Founder of [Olunix](https://olunix.com) and creator of [Vantage](https://olunix.com/vantage/)** -- building products and growth systems for founders, based in Toronto, Ontario, Canada.
 
 I'm also the Deal Partner Program Manager at [Boardy](https://boardy.ai).
 
@@ -13,7 +13,7 @@ I help early-stage AI startups build go-to-market systems that actually convert.
 ## Current work
 
 - **[Olunix](https://olunix.com)** -- the company I founded, focused on products and growth systems for founders
-- **Vantage** -- a positioning product I built for founders
+- **[Vantage](https://olunix.com/vantage/)** -- a positioning product I built for founders
 - **[Boardy](https://boardy.ai)** -- Deal Partner Program Manager, working on onboarding, relationships, and activation across the partner network
 - **[Engine Cooling Fan Controller](https://minamankarious.com/fan-controller/index.html)** -- interactive embedded systems simulator (HCS12, CAN bus, PWM)
 
@@ -31,6 +31,9 @@ Read more at [minamankarious.com/articles](https://minamankarious.com/articles)
 ## Connect
 
 - [minamankarious.com](https://minamankarious.com)
+- [About](https://minamankarious.com/about)
+- [Media kit](https://minamankarious.com/media)
+- [Olunix founder profile](https://olunix.com/founder/)
 - [LinkedIn](https://www.linkedin.com/in/mina-mankarious)
 - [X / Twitter](https://x.com/minamankarious)
 - [Newsletter](https://minamankarious.com/newsletter)
