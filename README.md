@@ -4,7 +4,7 @@
 
 I'm also the Deal Partner Program Manager at [Boardy](https://boardy.ai).
 
-I completed my degree in Automotive Engineering Technology at McMaster University.
+I'm studying Automotive Engineering Technology at McMaster University, with expected completion in December 2026.
 
 ## What I do
 
